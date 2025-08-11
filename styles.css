@@ -1,0 +1,59 @@
+body {
+  background-color: bisque;
+
+  color: darkgreen;
+
+  font-family: "Montserrat", "Oswald", "Nunito";
+}
+
+p {
+  font-size: 20px;
+}
+
+.results-div {
+  background-color: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+.form-div {
+  background-color: white;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  row-gap: 30px;
+}
+
+a {
+  color: darkred;
+}
+
+a:hover {
+  color: red;
+}
+
+label {
+  border-style: solid;
+  border-width: 2px;
+  border-radius: 10px;
+  border-color: grey;
+  padding: 10px;
+  margin: 10px;
+  background-color: lightgray;
+
+  
+}

@@ -1,0 +1,1 @@
+// the js in results page script did not work here so its blank
